@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | Fresh Basket</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="auth-page">
+        <div class="auth-card" style="max-width: 600px;">
+            <a href="index.html" class="logo" style="justify-content: center; margin-bottom: 20px;">
+                <i class="fa-solid fa-basket-shopping"></i> Fresh Basket
+            </a>
+            
+            <div class="auth-header" style="margin-bottom: 30px;">
+                <h2>Create Account</h2>
+                <p>Join us to get fresh organic groceries</p>
+            </div>
+            
+            <form action="login.html" class="auth-form">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" class="form-control" placeholder="John Doe" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="+1 234 567 890" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" class="form-control" placeholder="Create password" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" id="confirm-password" class="form-control" placeholder="Confirm password" required>
+                    </div>
+                </div>
+                
+                <div class="auth-options" style="justify-content: flex-start; margin-top: 10px;">
+                    <label style="display: flex; align-items: flex-start; gap: 8px; font-weight: 400; text-align: left;">
+                        <input type="checkbox" required style="margin-top: 5px;"> 
+                        <span>I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></span>
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn">Register Account <i class="fa-solid fa-user-plus"></i></button>
+            </form>
+            
+            <div class="auth-footer">
+                <p>Already have an account? <a href="login.html">Login Here</a></p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
